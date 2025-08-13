@@ -1,0 +1,13 @@
+{
+    "courses":[
+        { title: "Systemutveckling", time: "2 år", points: "400 YH-poäng" },
+    { title: ".NET-utvecklare", time: "2 år", points: "300 YH-poäng" },
+    { title: "AI developer", time: "2 år", points: "300 YH-poäng" },
+    { title: "DevOps Engineer", time: "2 år", points: "300 YH-poäng" },
+    { title: "Frontendutvecklare", time: "2 år", points: "300 YH-poäng" },
+    { title: "Backendutvecklare", time: "2 år", points: "300 YH-poäng" },
+    { title: "Artificiell Intelligens", time: "2 år", points: "300 YH-poäng" },
+    { title: "Data engineer", time: "2 år", points: "300 YH-poäng" },
+    { title: "Javautvecklare", time: "2 år", points: "300 YH-poäng" },
+    ]
+}
